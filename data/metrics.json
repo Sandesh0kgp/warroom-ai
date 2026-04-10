@@ -1,0 +1,125 @@
+{
+  "feature_name": "PurplePay Integration",
+  "launch_date": "2026-03-28",
+  "daily_metrics": [
+    {
+      "date": "2026-03-28",
+      "activation_rate": 0.41,
+      "dau": 118000,
+      "retention_d1": 0.37,
+      "api_latency_p95_ms": 230,
+      "error_rate": 0.013,
+      "support_tickets": 130,
+      "churn_rate": 0.019
+    },
+    {
+      "date": "2026-03-29",
+      "activation_rate": 0.42,
+      "dau": 120000,
+      "retention_d1": 0.36,
+      "api_latency_p95_ms": 240,
+      "error_rate": 0.014,
+      "support_tickets": 140,
+      "churn_rate": 0.019
+    },
+    {
+      "date": "2026-03-30",
+      "activation_rate": 0.43,
+      "dau": 121000,
+      "retention_d1": 0.36,
+      "api_latency_p95_ms": 245,
+      "error_rate": 0.014,
+      "support_tickets": 145,
+      "churn_rate": 0.020
+    },
+    {
+      "date": "2026-03-31",
+      "activation_rate": 0.42,
+      "dau": 120500,
+      "retention_d1": 0.35,
+      "api_latency_p95_ms": 250,
+      "error_rate": 0.015,
+      "support_tickets": 150,
+      "churn_rate": 0.020
+    },
+    {
+      "date": "2026-04-01",
+      "activation_rate": 0.45,
+      "dau": 125000,
+      "retention_d1": 0.36,
+      "api_latency_p95_ms": 260,
+      "error_rate": 0.018,
+      "support_tickets": 180,
+      "churn_rate": 0.021
+    },
+    {
+      "date": "2026-04-02",
+      "activation_rate": 0.48,
+      "dau": 130000,
+      "retention_d1": 0.37,
+      "api_latency_p95_ms": 310,
+      "error_rate": 0.025,
+      "support_tickets": 250,
+      "churn_rate": 0.022
+    },
+    {
+      "date": "2026-04-03",
+      "activation_rate": 0.52,
+      "dau": 135000,
+      "retention_d1": 0.39,
+      "api_latency_p95_ms": 450,
+      "error_rate": 0.045,
+      "support_tickets": 420,
+      "churn_rate": 0.028
+    },
+    {
+      "date": "2026-04-04",
+      "activation_rate": 0.54,
+      "dau": 140000,
+      "retention_d1": 0.38,
+      "api_latency_p95_ms": 520,
+      "error_rate": 0.058,
+      "support_tickets": 580,
+      "churn_rate": 0.035
+    },
+    {
+      "date": "2026-04-05",
+      "activation_rate": 0.55,
+      "dau": 138000,
+      "retention_d1": 0.35,
+      "api_latency_p95_ms": 610,
+      "error_rate": 0.065,
+      "support_tickets": 750,
+      "churn_rate": 0.042
+    },
+    {
+      "date": "2026-04-06",
+      "activation_rate": 0.53,
+      "dau": 132000,
+      "retention_d1": 0.31,
+      "api_latency_p95_ms": 850,
+      "error_rate": 0.082,
+      "support_tickets": 1200,
+      "churn_rate": 0.055
+    },
+    {
+      "date": "2026-04-07",
+      "activation_rate": 0.50,
+      "dau": 128000,
+      "retention_d1": 0.28,
+      "api_latency_p95_ms": 920,
+      "error_rate": 0.01,
+      "support_tickets": 1450,
+      "churn_rate": 0.062
+    }
+  ],
+  "baseline_averages_pre_launch": {
+    "activation_rate": 0.40,
+    "dau": 115000,
+    "retention_d1": 0.38,
+    "api_latency_p95_ms": 220,
+    "error_rate": 0.012,
+    "support_tickets": 120,
+    "churn_rate": 0.018
+  }
+}
